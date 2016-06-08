@@ -193,4 +193,4 @@ Now you can connect to the database with any data tool compatible with MySQL, an
 ## Conclusion
 So far, I strongly recommend Devart's various connectors for the different database engines. I haven't tried using any of Devart's other functionality, but the basic Entity Framework connector support in dotConnect is excellent and removes many of the setup headaches with other options. 
 
-You can find the documentation for Devart dotConnect for MySQL [here](https://www.devart.com/dotconnect/mysql/docs/). You can find the sample code for this on GitHub [here](
+You can find the documentation for Devart dotConnect for MySQL [here](https://www.devart.com/dotconnect/mysql/docs/). You can find the sample code for this on GitHub [here](https://github.com/LordCheese/MySqlWithDevart/tree/v1.0).
